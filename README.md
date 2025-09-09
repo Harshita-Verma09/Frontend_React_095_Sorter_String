@@ -54,3 +54,12 @@ npm run lint
 - `src/App.tsx` – App entry point
 - `src/main.tsx` – React root
 - `public/` – Static assets
+
+## Example
+
+1. Type a word (e.g., `banana`) in the input box and click **Add**.
+2. Add more words (e.g., `apple`, `orange`).
+3. Click **Sort Asc** to see:  
+   `apple, banana, orange`
+4. Click **Sort Desc** to see:  
+   `orange, banana,
