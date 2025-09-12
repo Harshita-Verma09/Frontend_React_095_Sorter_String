@@ -10,6 +10,7 @@ A simple React + TypeScript app to enter words and sort them in ascending or des
 
 ## Getting Started
 
+
 ### Prerequisites
 
 - Node.js (v18+ recommended)
